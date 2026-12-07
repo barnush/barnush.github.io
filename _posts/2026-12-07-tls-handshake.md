@@ -72,3 +72,11 @@ After the handshake has finished successfully, the client can send its first GET
 ## Error
 
 If there is a problem with the hello message, then the server will send a hello retry message to try to negotiate a new connection with the client. If they can't find a common ground and don't love each other, the server is forced to abort the connection.
+
+## Sources
+https://tls12.xargs.org/
+https://www.cloudflare.com/learning/ssl/what-happens-in-a-tls-handshake/
+https://tls13.xargs.org/#server-handshake-finished
+https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
+https://www.youtube.com/watch?v=yPdJVvSyMqk&t
+https://www.youtube.com/watch?v=86cQJ0MMses
