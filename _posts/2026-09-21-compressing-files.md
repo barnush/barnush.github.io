@@ -6,13 +6,13 @@ title: "Compressing Files"
 ## Lossless vs Lossy algorithms
 I'm sure we've seen images that were sent over the internet, especially over messenger that didn't look as good as it was on the phone. Well, welcome to **lossy algorithms.** One of the most used algorithms for things like pictures is **.jpeg**.
 
-![Lossy compression]({{ '/assets/images/s07-i01.png' | relative_url }})
+![Lossy compression]({{ '/assets/images/s07-i01.webp' | relative_url }})
 
 Source: [Cyberhoot](https://cyberhoot.com/wp-content/uploads/2022/03/video-compression-1000x700.jpeg)
 
 On the other hand we have lossless algorithms we use for files 99% of the time. For example if you have a code you want to send over the internet, you would like to choose a lossless algorithm preferably such as **gzip known as .gz** [GNU gzip](https://www.gnu.org/software/gzip/) combined with tar if we talk about folders. gzip cannot compress a folder, so we have **tar** for that, that's why you see **.tar.gz**. We will look at how the gzip compression algorithm works, because that's one of the most used ones, and it is a beautiful GNU project also. I would also recommend looking at the **7z** compression algorithm.
 
-![tar and gzip]({{ '/assets/images/s07-i02.png' | relative_url }})
+![tar and gzip]({{ '/assets/images/s07-i02.webp' | relative_url }})
 
 Source: [Wikipedia](https://upload.wikimedia.org/wikipedia/commons/4/42/Targzip.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 
@@ -26,23 +26,23 @@ It uses the DEFLATE algorithm to compress files, which uses a combination of LZ7
 
 Let's take a look at my file (note):
 
-![My note]({{ '/assets/images/s07-i03.png' | relative_url }})
+![My note]({{ '/assets/images/s07-i03.webp' | relative_url }})
 
 We have a table, where we write out what the most sold phone brand was.
 
 You might say, oh okay so compress it with let's say S=Samsung, A=Apple....
 
-![Brands replaced with letters]({{ '/assets/images/s07-i04.png' | relative_url }})
+![Brands replaced with letters]({{ '/assets/images/s07-i04.webp' | relative_url }})
 
 Not a bad idea, but this way only we know what these letters mean, so we would use some describing like this:
 
-![Letters with descriptions]({{ '/assets/images/s07-i05.png' | relative_url }})
+![Letters with descriptions]({{ '/assets/images/s07-i05.webp' | relative_url }})
 
 We are getting closer, instead let us try the Huffman encoding and binary tree.
 
 What we will do is to count how many times each word occurs and put them into the binary tree, you will see why we need it and why it is a beautiful, yet simple idea.
 
-![Binary tree]({{ '/assets/images/s07-i06.png' | relative_url }})
+![Binary tree]({{ '/assets/images/s07-i06.webp' | relative_url }})
 
 I know, I know, Mona Lisa might be better.
 
@@ -53,7 +53,7 @@ Now why this matters is that we have words that occur often in a file, with this
 
 So now if we apply this to my note:
 
-![Compressed note]({{ '/assets/images/s07-i07.png' | relative_url }})
+![Compressed note]({{ '/assets/images/s07-i07.webp' | relative_url }})
 
 We could do this also with the months etc. Just so you understand. This looks much lighter than the previous ones, right? It is.
 

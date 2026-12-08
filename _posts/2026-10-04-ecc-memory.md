@@ -11,7 +11,7 @@ Why do we need it? Well, electricity is a tricky thing. There is something calle
 ## 2D parity (the idea behind Hamming code)
 This scheme is **SEC-DED**. We will come back to these words later.
 
-![2D parity grid with row parity]({{ '/assets/images/s09-i01.png' | relative_url }})
+![2D parity grid with row parity]({{ '/assets/images/s09-i01.webp' | relative_url }})
 
 Take a look at this picture.
 
@@ -20,7 +20,7 @@ For example, the first row has **4** 1s, so the 'P' bit, which we call the parit
 
 But to pinpoint the exact bit, we also need to count the **columns**.
 
-![2D parity grid with column parity]({{ '/assets/images/s09-i02.png' | relative_url }})
+![2D parity grid with column parity]({{ '/assets/images/s09-i02.webp' | relative_url }})
 
 Now let's look at the second row, for example.
 
@@ -31,7 +31,7 @@ This grid layout is called **2D parity**. It can correct one flipped bit in the 
 
 ## Let's corrupt a bit somewhere
 
-![Grid with one flipped bit]({{ '/assets/images/s09-i03.png' | relative_url }})
+![Grid with one flipped bit]({{ '/assets/images/s09-i03.webp' | relative_url }})
 
 Let's say that in row 5, column 8, one of our bits changed because of a voltage spike.
 
@@ -39,7 +39,7 @@ To detect this, we count the 1s in **row 5** again. We will see that there are n
 
 ## Change it back!
 
-![Locating and fixing the flipped bit]({{ '/assets/images/s09-i04.png' | relative_url }})
+![Locating and fixing the flipped bit]({{ '/assets/images/s09-i04.webp' | relative_url }})
 
 We can easily locate the wrong bit and **flip it back**. It's basically a coordinate grid.
 

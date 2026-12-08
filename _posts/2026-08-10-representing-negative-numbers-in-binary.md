@@ -8,7 +8,7 @@ Hello guys & gals, it's barnus. After some vacations it is time to get back to l
 ## Signal bit
 If I'm not wrong this was the first solution for this kind of problem, but it has some problems, although it is pretty easy. Simply, we take the **first bit** and if it is a **1**, then we have a negative number, but if it is a **0**, we have a positive number. Problem solved easily, right? **No, not really**.
 
-![Signal bit representation]({{ '/assets/images/s06-i01.png' | relative_url }})
+![Signal bit representation]({{ '/assets/images/s06-i01.webp' | relative_url }})
 
 As you can see, we have some strange things going on here. First, we have a **negative zero -0**, which would go into a fight with math. Secondly, let's try to do math with it. Let's **subtract 2 from 2**, which should be 0 **according to my math**. Now if we perform this subtraction in binary, we get 1100, which is -4 in binary. Nice try, go next.
 
@@ -28,7 +28,7 @@ We approach this problem by simply **inverting each bit**, so for example:
 
 So let's look at my beautiful drawing:
 
-![One's complement representation]({{ '/assets/images/s06-i02.png' | relative_url }})
+![One's complement representation]({{ '/assets/images/s06-i02.webp' | relative_url }})
 
 We still have this kind of **signal bit behaviour**, even after we flipped the bits, there is still a -0. BUT, now let's try math with this one too. Do the same as before.
 
@@ -58,7 +58,7 @@ Again, **pretty close**. Now, if you see the pattern, we always have to **add 1*
 ## Two’s Complement
 After progress was made in this field, there were some bright minds, like **John von Neumann** (I'm a proud Hungarian, btw), who came up with two's complement. Again, we still have this signal bit behaviour, but way smarter.
 
-![Two's complement representation]({{ '/assets/images/s06-i03.png' | relative_url }})
+![Two's complement representation]({{ '/assets/images/s06-i03.webp' | relative_url }})
 
 As you can see, we got **rid of** the negative zero, instead we have **-8**, which does the math perfectly, if we take **-8, 4, 2, 1,** then we realise that all numbers can be calculated easily. For example **(-8)+4+2 = -2**.
 Also, if we do some math again:

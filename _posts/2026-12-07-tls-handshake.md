@@ -26,7 +26,7 @@ Only after this does the TLS handshake begin.
 
 So we have a **client** and a **server**. First, the client sends a **Client Hello** message:
 
-![Client Hello]({{ '/assets/images/tls-i01.png' | relative_url }})
+![Client Hello]({{ '/assets/images/tls-i01.webp' | relative_url }})
 
 Yeah, it really says hello.
 
@@ -36,7 +36,7 @@ Then we have the cipher suites. TLS 1.3 only supports 5 cipher suites, such as *
 The client also generates a random string of 32 bytes called the **client random**, which will be used later in the handshake.
 And the key share, which is basically a list of public keys (one for each key exchange method, for example x25519) that the server might find suitable.
 
-![Server Hello]({{ '/assets/images/tls-i02.png' | relative_url }})
+![Server Hello]({{ '/assets/images/tls-i02.webp' | relative_url }})
 
 The server, like a gentleman, also sends back a **Server Hello** message.
 
@@ -67,7 +67,7 @@ After they have calculated the session key, which is symmetric, they both send a
 
 After the handshake has finished successfully, the client can send its first GET or whatever request it wants, and it will be encrypted. There is no way for a middleman to know what these keys are (as of 2026-10-11 :)).
 
-![Encrypted request]({{ '/assets/images/tls-i03.png' | relative_url }})
+![Encrypted request]({{ '/assets/images/tls-i03.webp' | relative_url }})
 
 ## Error
 

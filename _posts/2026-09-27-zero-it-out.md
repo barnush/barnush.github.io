@@ -8,13 +8,13 @@ When a program starts, a lot of code runs before yours does. The kernel sets up 
 
 If you are familiar with assembly (I recommend learning it, because it teaches you a lot about how computers work), you might know the register **rsp**. This is the stack pointer register. It points to the top of the stack, which is the lowest address currently in use.
 
-![The rsp register and the stack]({{ '/assets/images/s08-i01.png' | relative_url }})
+![The rsp register and the stack]({{ '/assets/images/s08-i01.webp' | relative_url }})
 
 ## What is a stack
 Imagine it as a horizontal line, with lower addresses on the left and higher addresses on the right. It works a bit backwards: if we move "left", we extend the stack, and if we move "right", we shrink it again.
 As you can see, to extend the stack with new values we actually have to decrement rsp. Let's say I want my program to reserve 128 bytes of stack space. I subtract 128 from **rsp**.
 
-![Reserving 128 bytes on the stack]({{ '/assets/images/s08-i02.png' | relative_url }})
+![Reserving 128 bytes on the stack]({{ '/assets/images/s08-i02.webp' | relative_url }})
 
 Now I have the bytes [rsp + 0] through [rsp + 127] **(127 because we start counting at 0, so 0 through 127 is 128 bytes)**.
 
