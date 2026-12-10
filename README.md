@@ -1,2 +1,2 @@
-# barnush.github.io
-Cool
+# sec.barnus.net
+Some compsci stuff
